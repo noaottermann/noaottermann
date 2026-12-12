@@ -2,7 +2,7 @@
 
 ### Computer Science Student | Software Development | Scientific Computing
 
-I'm a computer science student at **ENSISA – University of Haute-Alsace**, France, with a strong interest in software engineering, algorithms and scientific applications.
+I'm a computer science student at ENSISA – University of Haute-Alsace, France, with a strong interest in software engineering, algorithms and scientific applications.
 
 I enjoy designing and developing software that combines technical challenges, mathematical reasoning and practical applications. I'm particularly interested in understanding how things work under the hood and turning complex ideas into functional, well-structured solutions.
 
@@ -10,7 +10,7 @@ I enjoy designing and developing software that combines technical challenges, ma
 
 ## About Me
 
-- Computer Science student at **ENSISA**, University of Haute-Alsace.
+- Computer Science student at ENSISA, University of Haute-Alsace.
 - Interested in software engineering, application development and algorithms.
 - Particularly interested in mathematics, physics and scientific computing.
 - Enjoy exploring algorithmic challenges and problem-solving.
@@ -62,8 +62,6 @@ A graphical application for designing, simulating and analyzing electrical circu
 
 **Main focus:** Scientific computing, numerical methods, software architecture and electrical engineering.
 
-[View repository](https://github.com/noaottermann/Nodal)
-
 ### [CheckThisOut](https://github.com/noaottermann/checkthisout)
 
 **Chess Game & Artificial Intelligence | Python · Pygame**
@@ -81,8 +79,6 @@ A chess application featuring standard chess rules, multiple game modes and expe
 - Move history, navigation and board interaction features.
 
 **Main focus:** Algorithms, game development, artificial intelligence and problem-solving.
-
-[View repository](https://github.com/noaottermann/checkthisout)
 
 ---
 
