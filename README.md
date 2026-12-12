@@ -2,19 +2,9 @@
 
 ### Computer Science Student | Software Development | Scientific Computing
 
-I'm a computer science student at ENSISA – University of Haute-Alsace, France, with a strong interest in software engineering, algorithms and scientific applications.
+I'm a computer science student at ENSISA – University of Haute-Alsace, France, interested in software engineering, algorithms and scientific applications.
 
-I enjoy designing and developing software that combines technical challenges, mathematical reasoning and practical applications. I'm particularly interested in understanding how things work under the hood and turning complex ideas into functional, well-structured solutions.
-
----
-
-## About Me
-
-- Computer Science student at ENSISA, University of Haute-Alsace.
-- Interested in software engineering, application development and algorithms.
-- Particularly interested in mathematics, physics and scientific computing.
-- Enjoy exploring algorithmic challenges and problem-solving.
-- Always learning, experimenting and building new things.
+I enjoy building software that combines programming, mathematical reasoning and real-world problem-solving, with a particular interest in understanding the technical principles behind the systems I develop.
 
 ---
 
@@ -22,22 +12,21 @@ I enjoy designing and developing software that combines technical challenges, ma
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+\
+
 
 **Frameworks & Libraries**
 
-![PyQt](https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+\
+
 
 **Tools & Development Environment**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+
+\
+
 
 ---
 
@@ -45,61 +34,54 @@ I enjoy designing and developing software that combines technical challenges, ma
 
 ### [Nodal](https://github.com/noaottermann/Nodal)
 
-**Electrical Circuit Simulator | Python · PyQt5 · NumPy**
+**Electrical Circuit Simulator | Python · PyQt · NumPy**
 
-A graphical application for designing, simulating and analyzing electrical circuits composed of various components.
+A desktop application for designing, simulating and analyzing electrical circuits.
 
-**Highlights:**
-
-- Interactive circuit editor with component placement and connections.
-- Multiple electrical components with configurable parameters.
-- DC, AC and transient simulation engines.
+- Interactive circuit editor with configurable electrical components.
+- DC, AC and transient simulation.
 - Modified Nodal Analysis (MNA) for numerical circuit solving.
-- Interactive visualization of electrical simulation results.
+- Visualization of voltage and current over time.
 - Circuit import/export and JSON persistence.
 - Modular Model-View-Controller (MVC) architecture.
-- Unit and integration testing.
 
-**Main focus:** Scientific computing, numerical methods, software architecture and electrical engineering.
+**Key areas:** Scientific computing, numerical methods, electrical engineering and software architecture.
 
 ### [CheckThisOut](https://github.com/noaottermann/checkthisout)
 
 **Chess Game & Artificial Intelligence | Python · Pygame**
 
-A chess application featuring standard chess rules, multiple game modes and experimental AI opponents.
+A chess application featuring standard chess rules, multiple variants and experimental AI opponents.
 
-**Highlights:**
-
-- Implementation of standard chess rules, including castling, en passant and promotion.
-- Multiple variants: Chess960, Giveaway, Three-check and King of the Hill.
+- Complete implementation of standard chess rules.
+- Chess variants: Chess960, Giveaway, Three-check and King of the Hill.
 - Player vs Player and Player vs AI modes.
-- AI opponents using random moves and the Negamax algorithm.
+- AI opponents based on random moves and the Negamax algorithm.
 - Experimental neural-network-based AI.
-- Customizable board, pieces and sounds.
-- Move history, navigation and board interaction features.
+- Move history, board customization and interactive gameplay.
 
-**Main focus:** Algorithms, game development, artificial intelligence and problem-solving.
+**Key areas:** Algorithms, game development, artificial intelligence and problem-solving.
 
 ---
 
 ## Currently Working On
 
-### UHA Campus Navigator
+### InSite
 
 **Campus Navigation & Room Availability Platform**
 
-Exploring the development of a platform designed to help University of Haute-Alsace students navigate campus buildings and find available study rooms.
+InSite is a project aimed at improving the everyday experience of students at the University of Haute-Alsace by making campus information and study spaces easier to access.
 
 **Planned features:**
 
-- Interactive campus maps and building navigation.
-- Room availability based on university timetable data.
-- Search and filtering for rooms and facilities.
-- A practical interface for students.
+- Interactive maps of university campuses and buildings.
+- Building navigation and room location.
+- Room availability based on university timetable data (ADE).
+- Search and filtering for available rooms and facilities.
 
-**Main focus:** Web and mobile development, data processing, mapping and software architecture.
+**Key areas:** Application development, data processing, interactive mapping and software architecture.
 
-*Currently in the planning and development phase.*
+*Currently in development.*
 
 ---
 
@@ -125,29 +107,29 @@ Worked within the IT department, contributing to digitalization initiatives and 
 - Scientific Computing & Numerical Methods
 - Mathematics & Physics
 - Computer Networks & IT Infrastructure
-- Web & Mobile Application Development
 
 ---
 
 ## Get in Touch
 
-I'm always open to connecting with developers, engineers and people who enjoy building interesting projects.
+I'm always interested in connecting with developers, engineers and people working on interesting technical projects.
 
 - **Email:** [noaottermann68@gmail.com](mailto\:noaottermann68@gmail.com)
-- **LinkedIn:** [linkedin.com/in/noa-ottermann](https://www.linkedin.com/in/noa-ottermann/)
+- **LinkedIn:** [linkedin.com/in/noa-ottermann-529401344](https://www.linkedin.com/in/noa-ottermann-529401344/)
 - **GitHub:** [github.com/noaottermann](https://github.com/noaottermann)
 
 ---
 
-## GitHub Statistics
+<details>
+<summary><strong>GitHub Statistics</strong></summary>
 
-<p align="center">   <img height="165" src="[https://github-readme-stats.vercel.app/api?username=noaottermann&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=noaottermann\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=noaottermann&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=noaottermann\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most Used Languages" /> </p>
+<br>
+
+<p align="center">   <img height="165" src="[https://github-stats-extended.vercel.app/api?username=noaottermann&show_icons=true&hide_border=true&theme=transparent](https://github-stats-extended.vercel.app/api?username=noaottermann\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Statistics" />   <img height="165" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=noaottermann&layout=compact&hide_border=true&theme=transparent](https://github-stats-extended.vercel.app/api/top-langs/?username=noaottermann\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most Used Languages" /> </p>
 
 <p align="center">   <img src="[https://streak-stats.demolab.com?user=noaottermann&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=noaottermann\&hide_border=true\&theme=transparent)" alt="GitHub Contribution Streak" /> </p>
 
-<p align="center">
-&#x20; <img src="[https://komarev.com/ghpvc/?username=noaottermann&style=flat-square&color=grey&label=Profile+Views](https://komarev.com/ghpvc/?username=noaottermann\&style=flat-square\&color=grey\&label=Profile+Views)" alt="Profile Views" />
-</p>
+</details>
 
 ---
 
