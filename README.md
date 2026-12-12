@@ -124,7 +124,7 @@ Worked within the IT department, contributing to digitalization initiatives and 
 I'm always interested in connecting with developers, engineers and people working on interesting technical projects.
 
 - **Email:** [noaottermann68@gmail.com](mailto\:noaottermann68@gmail.com)
-- **LinkedIn:** [linkedin.com/in/noa-ottermann-529401344](https://www.linkedin.com/in/noa-ottermann-529401344/)
+- **LinkedIn:** [linkedin.com/in/noa-ottermann](https://www.linkedin.com/in/noa-ottermann/)
 - **GitHub:** [github.com/noaottermann](https://github.com/noaottermann)
 
 ---
