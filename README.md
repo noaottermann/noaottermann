@@ -141,16 +141,16 @@ I'm always open to connecting with developers, engineers and people who enjoy bu
 
 ## GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=noaottermann&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=noaottermann\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=noaottermann&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=noaottermann\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most Used Languages" /> \</p>
+<p align="center">   <img height="165" src="[https://github-readme-stats.vercel.app/api?username=noaottermann&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=noaottermann\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=noaottermann&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=noaottermann\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most Used Languages" /> </p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=noaottermann&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=noaottermann\&hide_border=true\&theme=transparent)" alt="GitHub Contribution Streak" /> \</p>
+<p align="center">   <img src="[https://streak-stats.demolab.com?user=noaottermann&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=noaottermann\&hide_border=true\&theme=transparent)" alt="GitHub Contribution Streak" /> </p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=noaottermann&style=flat-square&color=grey&label=Profile+Views](https://komarev.com/ghpvc/?username=noaottermann\&style=flat-square\&color=grey\&label=Profile+Views)" alt="Profile Views" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://komarev.com/ghpvc/?username=noaottermann&style=flat-square&color=grey&label=Profile+Views](https://komarev.com/ghpvc/?username=noaottermann\&style=flat-square\&color=grey\&label=Profile+Views)" alt="Profile Views" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always curious, always building, always improving.\</i>
-\</p>
+<p align="center">
+&#x20; <i>Always curious, always building, always improving.</i>
+</p>
